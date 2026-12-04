@@ -1,0 +1,17 @@
+id,ejercicio,paso,archivo_raw,archivo_annotated,estado,tipo,origen,comentarios
+E1-S1,E1,1,raw\e1-step1-workfolder.raw.png,annotated\e1-step1-workfolder.png,approved,must,local,Comprobar ruta de trabajo local
+E1-S2A,E1,2,raw\e1-step2-clone-vs-url.raw.png,annotated\e1-step2-clone-vs-url.png,manual,must,vs-ui,Requiere UI de Visual Studio
+E1-S2B,E1,2,raw\e1-step2-clone-vs-location.raw.png,annotated\e1-step2-clone-vs-location.png,manual,must,vs-ui,Requiere UI de Visual Studio
+E1-S4,E1,4,raw\e1-step4-app-running.raw.png,annotated\e1-step4-app-running.png,approved,must,local-web,App corriendo
+E1-S5,E1,5,raw\e1-step5-tests-build.raw.png,annotated\e1-step5-tests-build.png,approved,must,local-log,Salida de test/build
+E2-S1,E2,1,raw\e2-step1-copilot-ready.raw.png,annotated\e2-step1-copilot-ready.png,manual,must,vs-ui,Panel Copilot en VS
+E2-S5,E2,5,raw\e2-step5-onboarding-notes.raw.png,annotated\e2-step5-onboarding-notes.png,approved,must,local-doc,Notas de onboarding
+E3-S1,E3,1,raw\e3-step1-coverage-baseline.raw.png,annotated\e3-step1-coverage-baseline.png,approved,must,local-web,Reporte de cobertura
+E3-S3,E3,3,raw\e3-step3-new-tests.raw.png,annotated\e3-step3-new-tests.png,approved,must,local-code,Archivo de pruebas
+E3-S5,E3,5,raw\e3-step5-quality-review.raw.png,annotated\e3-step5-quality-review.png,approved,must,local-doc,Resumen de calidad
+E4-S2,E4,2,raw\e4-step2-plan-mode.raw.png,annotated\e4-step2-plan-mode.png,manual,must,copilot-chat,Plan mode
+E4-S5,E4,5,raw\e4-step5-agent-retro.raw.png,annotated\e4-step5-agent-retro.png,manual,must,copilot-chat,Retro del agente
+E5-S2,E5,2,raw\e5-step2-agent-assigned.raw.png,annotated\e5-step2-agent-assigned.png,blocked,must,github-cloud-agent,Pendiente por permisos del agente
+E5-S5,E5,5,raw\e5-step5-feature-verified.raw.png,annotated\e5-step5-feature-verified.png,blocked,must,github-cloud-agent,Pendiente por permisos del agente
+E6-S4,E6,4,raw\e6-step4-context-flow.raw.png,annotated\e6-step4-context-flow.png,approved,must,github-cli,Flujo de contexto con issues
+E7-S4,E7,4,raw\e7-step4-before-after.raw.png,annotated\e7-step4-before-after.png,approved,must,local-doc,Comparativo before/after
