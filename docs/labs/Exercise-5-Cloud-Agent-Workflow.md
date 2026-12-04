@@ -22,9 +22,10 @@ Quieres liberar capacidad del equipo delegando un cambio incremental a cloud age
 
 Antes de ejecutar el ejercicio, valida en GitHub:
 
-1. Copilot coding agent habilitado para el repositorio.
-2. Permisos para asignar issues al bot de Copilot.
-3. GitHub Actions habilitado para que el PR ejecute checks.
+1. **Copilot in the cloud** habilitado para la organización/repositorio.
+2. **Copilot cloud agent** disponible en el repositorio.
+3. En el issue, **Copilot** aparece en la lista de **Assignees**.
+4. GitHub Actions habilitado para que el PR ejecute checks.
 
 Si no puedes asignar el issue al bot (por ejemplo, error de permisos), aplica fallback:
 
