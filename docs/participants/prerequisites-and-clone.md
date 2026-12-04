@@ -14,7 +14,7 @@
 
 ```powershell
 cd C:\dev
-git clone <REPO_URL>
+git clone https://github.com/tinocoh/gh-copilot-workshop-vs.git
 cd gh-copilot-workshop-vs\eCommApp
 npm install
 ```

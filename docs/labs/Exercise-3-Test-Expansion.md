@@ -64,6 +64,8 @@ Implementa los tests faltantes para CartPage con enfoque en escenarios edge.
 
 ## Paso 4: Ejecutar y ajustar
 
+Desde `eCommApp`:
+
 ```powershell
 npm run test:run
 npm run test:coverage

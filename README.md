@@ -19,7 +19,7 @@ Proyecto base para construir un workshop de GitHub Copilot, optimizado para Visu
 
 ```powershell
 cd C:\dev
-git clone <REPO_URL>
+git clone https://github.com/tinocoh/gh-copilot-workshop-vs.git
 cd gh-copilot-workshop-vs\eCommApp
 npm install
 npm run dev
@@ -48,9 +48,3 @@ Abrir: `http://127.0.0.1:8000`
 ### Publicación
 
 El workflow `.github/workflows/docs-pages.yml` publica automáticamente el sitio al hacer push en `main`.
-
-### Exportar versión pública mínima (allowlist)
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\export-public.ps1 -SourceRoot . -OutputRoot C:\dev\gh-copilot-workshop-public
-```

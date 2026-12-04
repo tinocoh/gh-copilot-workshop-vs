@@ -40,7 +40,7 @@ Acabas de unirte al equipo de **The Daily Harvest** y necesitas dejar el entorno
 
 ```powershell
 cd C:\dev
-git clone <REPO_URL_PUBLICA_O_PRIVADA>
+git clone https://github.com/tinocoh/gh-copilot-workshop-vs.git
 cd gh-copilot-workshop-vs
 ```
 
@@ -88,6 +88,8 @@ Abre el sitio local y valida:
 > Screenshot sugerido: `assets/screenshots/e1-step4-app-running.png`
 
 ## Paso 5: Verificación mínima de calidad
+
+Desde `eCommApp`:
 
 ```powershell
 npm run test:run

@@ -22,4 +22,4 @@ Este directorio contiene la guía detallada de los 7 ejercicios adaptados:
 
 ## Evidencia visual
 
-Ver checklist de capturas: `../media/screenshot-checklist.md`.
+Usa los nombres de screenshot sugeridos dentro de cada ejercicio para homologar la evidencia.

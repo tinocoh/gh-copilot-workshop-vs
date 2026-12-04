@@ -18,6 +18,20 @@ Delegar una mejora funcional por Issue y cerrar ciclo PR.
 
 Quieres liberar capacidad del equipo delegando un cambio incremental a cloud agent.
 
+## Preflight de capacidad (obligatorio)
+
+Antes de ejecutar el ejercicio, valida en GitHub:
+
+1. Copilot coding agent habilitado para el repositorio.
+2. Permisos para asignar issues al bot de Copilot.
+3. GitHub Actions habilitado para que el PR ejecute checks.
+
+Si no puedes asignar el issue al bot (por ejemplo, error de permisos), aplica fallback:
+
+1. Resolver el issue con Copilot Chat/Agent local en Visual Studio.
+2. Abrir PR manual con el mismo alcance y criterios de aceptación.
+3. Continuar el resto del ejercicio desde el PR manual.
+
 ## Paso 1: Crear issue bien definido
 
 En GitHub, crear issue con:
@@ -62,7 +76,7 @@ Resume los cambios del PR, riesgos y pruebas ejecutadas.
 
 1. Marcar ready for review (si aplica).
 2. Merge PR.
-3. Sincronizar local:
+3. Desde `eCommApp`, sincronizar local:
 
 ```powershell
 git pull

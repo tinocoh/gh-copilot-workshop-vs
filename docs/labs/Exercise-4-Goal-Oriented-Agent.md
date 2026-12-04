@@ -24,6 +24,8 @@ Al menos **80%** de líneas en el módulo de app (`src/`), o mejora sustancial a
 
 ## Paso 1: Levantar baseline
 
+Desde `eCommApp`:
+
 ```powershell
 npm run test:coverage
 ```
@@ -61,6 +63,8 @@ Revisar que:
 3. reporte progreso.
 
 ## Paso 4: Revisión de resultados
+
+Desde `eCommApp`:
 
 ```powershell
 npm run test:coverage

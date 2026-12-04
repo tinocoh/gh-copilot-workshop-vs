@@ -81,6 +81,8 @@ Extrae comandos para correr, probar y construir la app.
 
 Comandos esperados:
 
+Desde `eCommApp`:
+
 ```powershell
 npm run dev
 npm run test:run
