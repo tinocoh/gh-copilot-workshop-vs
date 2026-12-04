@@ -43,20 +43,18 @@ npm install
 
 La funcionalidad vigente en GitHub Docs se referencia como **Copilot in the cloud** (política) y **Copilot cloud agent** (agente para asignar issues).
 
-### Verificación rápida para participante
-
-1. Abrir `https://github.com/settings/copilot/features`.
-2. Confirmar que tienes Copilot activo en plan de pago.
-3. En el repositorio del workshop, crear issue de prueba y validar que **Copilot** aparece en **Assignees**.
-
-### Habilitación rápida para admin (si no aparece Copilot en Assignees)
+### Habilitación rápida para admin
 
 #### Si el cliente usa Copilot Business o Enterprise (organización)
 
 1. **Organization owner**: ir a `Organization Settings -> Copilot -> Cloud`.
 2. Confirmar política **Copilot in the cloud = Enabled**.
 3. En **Repository access**, seleccionar `All repositories` o `Selected repositories` e incluir el repo del workshop.
-4. Confirmar que GitHub Actions está disponible en ese repo (E5 usa flujo cloud agent con PR/checks).
+4. En el repo del workshop: `Settings -> Actions -> General`.
+5. En **Actions permissions**, permitir ejecución de GitHub Actions según política corporativa.
+
+Referencia de GitHub Docs (Actions en repos):  
+`https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-or-limiting-github-actions-for-a-repository`
 
 Referencia de GitHub Docs (org):  
 `https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud`
@@ -65,6 +63,7 @@ Referencia de GitHub Docs (org):
 
 1. **Enterprise owner**: ir a `Enterprise Settings -> AI controls -> Copilot -> Configure features & clients`.
 2. Confirmar **Copilot in the cloud** habilitado para la organización donde vive el repo.
+3. Revisar la política de Actions a nivel enterprise/org y permitir uso en el repo del workshop.
 
 Referencia de GitHub Docs (enterprise):  
 `https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud`
