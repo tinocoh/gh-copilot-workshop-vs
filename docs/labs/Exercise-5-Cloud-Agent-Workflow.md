@@ -57,7 +57,9 @@ Feature: Contact Us page
 2. Confirmar creación de sesión y PR draft.
 3. Monitorear progreso en timeline/sesión.
 
-> Screenshot sugerido: `assets/screenshots/e5-step2-agent-assigned.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e5-step2-agent-assigned.png](../assets/screenshots/e5-step2-agent-assigned.png)
 
 ## Paso 3: Revisar PR generado
 
@@ -89,7 +91,9 @@ npm run test:run
 1. Ejecutar app.
 2. Confirmar que la funcionalidad nueva está disponible.
 
-> Screenshot sugerido: `assets/screenshots/e5-step5-feature-verified.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e5-step5-feature-verified.png](../assets/screenshots/e5-step5-feature-verified.png)
 
 ## Criterio de completitud
 
@@ -98,3 +102,6 @@ Completado cuando:
 1. issue pasa a PR y merge,
 2. cambios sincronizados localmente,
 3. funcionalidad validada sin regresiones evidentes.
+
+
+

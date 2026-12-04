@@ -31,7 +31,9 @@ Registrar:
 1. cobertura inicial,
 2. archivos con cobertura baja.
 
-> Screenshot sugerido: `assets/screenshots/e3-step1-coverage-baseline.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e3-step1-coverage-baseline.png](../assets/screenshots/e3-step1-coverage-baseline.png)
 
 ## Paso 2: Revisar pruebas actuales con Copilot
 
@@ -60,7 +62,9 @@ Prompt sugerido:
 Implementa los tests faltantes para CartPage con enfoque en escenarios edge.
 ```
 
-> Screenshot sugerido: `assets/screenshots/e3-step3-new-tests.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e3-step3-new-tests.png](../assets/screenshots/e3-step3-new-tests.png)
 
 ## Paso 4: Ejecutar y ajustar
 
@@ -85,7 +89,9 @@ Revisar con Copilot:
 Evalúa si los tests siguen buenas prácticas (AAA, nombres claros, independencia).
 ```
 
-> Screenshot sugerido: `assets/screenshots/e3-step5-quality-review.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e3-step5-quality-review.png](../assets/screenshots/e3-step5-quality-review.png)
 
 ## Criterio de completitud
 
@@ -94,3 +100,6 @@ Completado cuando:
 1. tests pasan en verde,
 2. cobertura mejora respecto a línea base,
 3. existe evidencia de al menos 3 nuevos escenarios útiles.
+
+
+

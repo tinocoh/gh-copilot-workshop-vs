@@ -63,7 +63,9 @@ Ejecutar el mismo prompt con/sin instrucciones y comparar:
 2. apego a estándares,
 3. retrabajo requerido.
 
-> Screenshot sugerido: `assets/screenshots/e7-step4-before-after.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e7-step4-before-after.png](../assets/screenshots/e7-step4-before-after.png)
 
 ## Paso 5: Registrar evidencia de valor
 
@@ -80,3 +82,6 @@ Completado cuando:
 1. existen instrucciones de repo,
 2. existe al menos un prompt reusable,
 3. hay evidencia de mejora de consistencia frente a baseline.
+
+
+

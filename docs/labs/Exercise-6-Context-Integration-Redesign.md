@@ -67,7 +67,9 @@ Registrar:
 2. número de saltos manuales evitados,
 3. tiempo aproximado ahorrado.
 
-> Screenshot sugerido: `assets/screenshots/e6-step4-context-flow.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e6-step4-context-flow.png](../assets/screenshots/e6-step4-context-flow.png)
 
 ## Criterio de completitud
 
@@ -76,3 +78,6 @@ Completado cuando:
 1. se crea o consulta contexto real de trabajo,
 2. se transforma en artefactos accionables (issue/plan),
 3. se documenta mejora de productividad por menor contexto manual.
+
+
+

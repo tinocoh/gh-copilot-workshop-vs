@@ -46,7 +46,9 @@ Validar que el plan incluya:
 2. estrategia de tests (unit/component),
 3. validación iterativa.
 
-> Screenshot sugerido: `assets/screenshots/e4-step2-plan-mode.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e4-step2-plan-mode.png](../assets/screenshots/e4-step2-plan-mode.png)
 
 ## Paso 3: Ejecutar en modo Agent
 
@@ -84,7 +86,9 @@ Prompt sugerido:
 Explica qué decisiones tomaste para priorizar archivos y qué riesgos quedaron abiertos.
 ```
 
-> Screenshot sugerido: `assets/screenshots/e4-step5-agent-retro.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e4-step5-agent-retro.png](../assets/screenshots/e4-step5-agent-retro.png)
 
 ## Criterio de completitud
 
@@ -93,3 +97,6 @@ Completado cuando:
 1. hay mejora medible de cobertura,
 2. existe plan + ejecución + evidencia,
 3. pruebas y build permanecen estables.
+
+
+

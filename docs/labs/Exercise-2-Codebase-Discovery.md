@@ -28,7 +28,9 @@ Ya tienes el proyecto corriendo. Ahora necesitas incorporarte rápido al equipo 
 2. Verifica que estás autenticado con tu cuenta GitHub.
 3. Selecciona modo de conversación para exploración (equivalente a preguntas de entendimiento, no edición masiva).
 
-> Screenshot sugerido: `assets/screenshots/e2-step1-copilot-ready.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e2-step1-copilot-ready.png](../assets/screenshots/e2-step1-copilot-ready.png)
 
 ## Paso 2: Entender propósito funcional de la app
 
@@ -99,7 +101,9 @@ Guardar en una nota corta:
 3. comandos clave,
 4. dudas técnicas.
 
-> Screenshot sugerido: `assets/screenshots/e2-step5-onboarding-notes.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e2-step5-onboarding-notes.png](../assets/screenshots/e2-step5-onboarding-notes.png)
 
 ## Criterio de completitud
 
@@ -108,3 +112,6 @@ Completado cuando el participante produce:
 1. resumen funcional,
 2. mapa de archivos críticos,
 3. lista de comandos de operación diaria.
+
+
+

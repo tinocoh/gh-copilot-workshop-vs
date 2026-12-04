@@ -32,7 +32,9 @@ Acabas de unirte al equipo de **The Daily Harvest** y necesitas dejar el entorno
 2. Confirma que trabajarás en `C:\dev\gh-copilot-workshop-vs`.
 3. Evita carpetas sincronizadas por OneDrive/SharePoint para prevenir conflictos de rendimiento y políticas de archivos.
 
-> Screenshot sugerido: `assets/screenshots/e1-step1-workfolder.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e1-step1-workfolder.png](../assets/screenshots/e1-step1-workfolder.png)
 
 ## Paso 2: Clonar el repositorio (ruta principal)
 
@@ -53,8 +55,12 @@ cd gh-copilot-workshop-vs
 5. Abre la solución/carpeta del proyecto.
 
 > Screenshots sugeridos:
-> - `assets/screenshots/e1-step2-clone-vs-url.png`
-> - `assets/screenshots/e1-step2-clone-vs-location.png`
+> - `e1-step2-clone-vs-url.png`
+>   
+>   ![Screenshot - e1-step2-clone-vs-url](../assets/screenshots/e1-step2-clone-vs-url.png)
+> - `e1-step2-clone-vs-location.png`
+>   
+>   ![Screenshot - e1-step2-clone-vs-location](../assets/screenshots/e1-step2-clone-vs-location.png)
 
 ## Paso 3: Resolver restricciones corporativas (si aplica)
 
@@ -85,7 +91,9 @@ Abre el sitio local y valida:
 2. Cambio a **Cart**.
 3. Presencia del botón **Contact Us**.
 
-> Screenshot sugerido: `assets/screenshots/e1-step4-app-running.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e1-step4-app-running.png](../assets/screenshots/e1-step4-app-running.png)
 
 ## Paso 5: Verificación mínima de calidad
 
@@ -101,7 +109,9 @@ Resultado esperado:
 - tests en verde,
 - build exitosa.
 
-> Screenshot sugerido: `assets/screenshots/e1-step5-tests-build.png`
+> Screenshot sugerido:
+>
+> ![Screenshot - ../assets/screenshots/e1-step5-tests-build.png](../assets/screenshots/e1-step5-tests-build.png)
 
 ## Criterio de completitud
 
@@ -110,3 +120,5 @@ Se considera completado cuando el participante deja evidencia de:
 1. Código local funcional.
 2. Tests ejecutados.
 3. Build generada sin errores.
+
+
