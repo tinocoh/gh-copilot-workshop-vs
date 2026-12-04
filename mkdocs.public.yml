@@ -1,0 +1,39 @@
+site_name: Taller de GitHub Copilot (Edición Visual Studio)
+site_description: Guía pública mínima para ejecutar el taller con Visual Studio y GitHub.
+site_url: https://tinocoh.github.io/gh-copilot-workshop-vs/
+repo_url: https://github.com/tinocoh/gh-copilot-workshop-vs
+repo_name: tinocoh/gh-copilot-workshop-vs
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Inicio: index.md
+  - Guías:
+      - Resumen: labs/README.md
+      - Ejercicio 1 - Setup y baseline: labs/Exercise-1-Setup-and-Baseline.md
+      - Ejercicio 2 - Descubrimiento del código: labs/Exercise-2-Codebase-Discovery.md
+      - Ejercicio 3 - Expansión de pruebas: labs/Exercise-3-Test-Expansion.md
+      - Ejercicio 4 - Agent orientado a objetivos: labs/Exercise-4-Goal-Oriented-Agent.md
+      - Ejercicio 5 - Flujo con cloud agent: labs/Exercise-5-Cloud-Agent-Workflow.md
+      - Ejercicio 6 - Integración de contexto: labs/Exercise-6-Context-Integration-Redesign.md
+      - Ejercicio 7 - Gobernanza y personalización: labs/Exercise-7-Governance-and-Customization-Redesign.md
+  - Participantes:
+      - Prerrequisitos y clonado: participants/prerequisites-and-clone.md
+
