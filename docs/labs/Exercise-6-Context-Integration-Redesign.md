@@ -9,10 +9,6 @@ Maximizar valor de integraciones de contexto sin acoplarse a UI específica de V
 - Flujo con herramientas GitHub aplicables en Visual Studio
 - Evidencia de reducción de contexto manual
 
-## Duración estimada
-
-35 minutos
-
 ## Escenario
 
 El equipo pierde tiempo cambiando entre IDE, navegador y documentación externa. Necesitas traer contexto operativo al flujo de desarrollo.
@@ -25,7 +21,7 @@ Este ejercicio mide **resultado**, no una UI concreta:
 2. transformarla en acciones de desarrollo,
 3. reducir cambios de contexto manual.
 
-## Paso 1: Levantar contexto de backlog
+## Paso 1: Levantar contexto de backlog (modo Ask)
 
 Prompt sugerido:
 
@@ -37,7 +33,7 @@ Entregable:
 
 - top 3 issues con recomendación de ejecución.
 
-## Paso 2: Crear issue técnico desde la sesión
+## Paso 2: Crear issue técnico desde la sesión (modo Agent)
 
 Prompt sugerido:
 
@@ -51,7 +47,7 @@ Validar que el issue creado incluya:
 2. aceptación medible,
 3. riesgos/notas.
 
-## Paso 3: Usar contexto documental para decidir arquitectura
+## Paso 3: Usar contexto documental para decidir arquitectura (modo Ask)
 
 Prompt sugerido:
 
@@ -67,10 +63,6 @@ Registrar:
 2. número de saltos manuales evitados,
 3. tiempo aproximado ahorrado.
 
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e6-step4-context-flow.png](../assets/screenshots/e6-step4-context-flow.png)
-
 ## Criterio de completitud
 
 Completado cuando:
@@ -78,6 +70,5 @@ Completado cuando:
 1. se crea o consulta contexto real de trabajo,
 2. se transforma en artefactos accionables (issue/plan),
 3. se documenta mejora de productividad por menor contexto manual.
-
 
 

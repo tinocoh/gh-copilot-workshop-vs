@@ -20,9 +20,8 @@ Este directorio contiene la guía detallada de los 7 ejercicios adaptados:
 6. `Exercise-6-Context-Integration-Redesign.md`
 7. `Exercise-7-Governance-and-Customization-Redesign.md`
 
-## Evidencia visual
+## Evidencia de ejecución
 
-Usa los nombres de screenshot sugeridos dentro de cada ejercicio para homologar la evidencia.
-
+Registra evidencia con salidas de comandos, cambios en archivos y resultados funcionales según el criterio de completitud de cada ejercicio.
 
 

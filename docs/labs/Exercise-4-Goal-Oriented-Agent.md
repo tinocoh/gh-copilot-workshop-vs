@@ -10,10 +10,6 @@ Llegar a meta de cobertura usando Plan + Agent.
 - Evidencia de iteraciones del agente
 - Cobertura objetivo alcanzada
 
-## Duración estimada
-
-45 minutos
-
 ## Escenario
 
 Necesitas subir cobertura global a un objetivo definido sin microgestionar cambios archivo por archivo.
@@ -32,7 +28,7 @@ npm run test:coverage
 
 Registrar cobertura inicial.
 
-## Paso 2: Crear plan en modo Plan
+## Paso 2: Crear plan en modo Plan/Ask
 
 Prompt sugerido:
 
@@ -45,10 +41,6 @@ Validar que el plan incluya:
 1. prioridad por riesgo,
 2. estrategia de tests (unit/component),
 3. validación iterativa.
-
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e4-step2-plan-mode.png](../assets/screenshots/e4-step2-plan-mode.png)
 
 ## Paso 3: Ejecutar en modo Agent
 
@@ -78,17 +70,13 @@ Comparar:
 - cobertura final,
 - diferencia porcentual.
 
-## Paso 5: Post-mortem técnico
+## Paso 5: Post-mortem técnico (modo Ask)
 
 Prompt sugerido:
 
 ```text
 Explica qué decisiones tomaste para priorizar archivos y qué riesgos quedaron abiertos.
 ```
-
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e4-step5-agent-retro.png](../assets/screenshots/e4-step5-agent-retro.png)
 
 ## Criterio de completitud
 
@@ -97,6 +85,5 @@ Completado cuando:
 1. hay mejora medible de cobertura,
 2. existe plan + ejecución + evidencia,
 3. pruebas y build permanecen estables.
-
 
 

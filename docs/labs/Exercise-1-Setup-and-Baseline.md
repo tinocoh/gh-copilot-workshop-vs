@@ -10,10 +10,6 @@ Dejar el entorno listo en Visual Studio y validar ejecución local del proyecto.
 - Dependencias instaladas
 - App ejecutando
 
-## Duración estimada
-
-30 minutos
-
 ## Prerrequisitos
 
 1. Visual Studio actualizado (con soporte para desarrollo web/Node.js).
@@ -32,10 +28,6 @@ Acabas de unirte al equipo de **The Daily Harvest** y necesitas dejar el entorno
 2. Confirma que trabajarás en `C:\dev\gh-copilot-workshop-vs`.
 3. Evita carpetas sincronizadas por OneDrive/SharePoint para prevenir conflictos de rendimiento y políticas de archivos.
 
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e1-step1-workfolder.png](../assets/screenshots/e1-step1-workfolder.png)
-
 ## Paso 2: Clonar el repositorio (ruta principal)
 
 ### Opción A (Git CLI)
@@ -53,14 +45,6 @@ cd gh-copilot-workshop-vs
 3. Pega la URL del repositorio.
 4. Define carpeta destino en `C:\dev`.
 5. Abre la solución/carpeta del proyecto.
-
-> Screenshots sugeridos:
-> - `e1-step2-clone-vs-url.png`
->   
->   ![Screenshot - e1-step2-clone-vs-url](../assets/screenshots/e1-step2-clone-vs-url.png)
-> - `e1-step2-clone-vs-location.png`
->   
->   ![Screenshot - e1-step2-clone-vs-location](../assets/screenshots/e1-step2-clone-vs-location.png)
 
 ## Paso 3: Resolver restricciones corporativas (si aplica)
 
@@ -91,9 +75,10 @@ Abre el sitio local y valida:
 2. Cambio a **Cart**.
 3. Presencia del botón **Contact Us**.
 
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e1-step4-app-running.png](../assets/screenshots/e1-step4-app-running.png)
+Antes del paso 5:
+
+1. Detén el servidor local con `Ctrl + C` en la misma terminal.
+2. Confirma que sigues en la carpeta `eCommApp`.
 
 ## Paso 5: Verificación mínima de calidad
 
@@ -109,10 +94,6 @@ Resultado esperado:
 - tests en verde,
 - build exitosa.
 
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e1-step5-tests-build.png](../assets/screenshots/e1-step5-tests-build.png)
-
 ## Criterio de completitud
 
 Se considera completado cuando el participante deja evidencia de:
@@ -120,5 +101,4 @@ Se considera completado cuando el participante deja evidencia de:
 1. Código local funcional.
 2. Tests ejecutados.
 3. Build generada sin errores.
-
 

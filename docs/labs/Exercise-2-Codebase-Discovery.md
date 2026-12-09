@@ -10,10 +10,6 @@ Usar Copilot para entender estructura, stack y build del proyecto.
 - Lista de archivos críticos
 - Comandos clave de build/test
 
-## Duración estimada
-
-30 minutos
-
 ## Escenario
 
 Ya tienes el proyecto corriendo. Ahora necesitas incorporarte rápido al equipo entendiendo:
@@ -26,13 +22,53 @@ Ya tienes el proyecto corriendo. Ahora necesitas incorporarte rápido al equipo 
 
 1. Abre el panel de chat de Copilot.
 2. Verifica que estás autenticado con tu cuenta GitHub.
-3. Selecciona modo de conversación para exploración (equivalente a preguntas de entendimiento, no edición masiva).
+3. Selecciona modo **Ask** (Interactive/Manual) para exploración y entendimiento.
 
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e2-step1-copilot-ready.png](../assets/screenshots/e2-step1-copilot-ready.png)
+## Paso 2: Definir contexto operativo de la sesión (modo Ask)
 
-## Paso 2: Entender propósito funcional de la app
+Antes de ejecutar los prompts técnicos, envía este prompt de encuadre:
+
+```text
+Contexto de trabajo:
+
+Trabaja SOLO con el repositorio/carpeta abierta en el IDE (eCommApp). Ignora cualquier otro tema de la sesión.
+
+Objetivo operativo:
+En cada interacción, responde la solicitud actual y deja trazabilidad mínima para construir una nota técnica acumulativa al cierre, sin depender de memoria externa.
+
+Reglas:
+1) No uses memoria fuera de este proyecto.
+2) Basa respuestas en evidencia verificable del código abierto.
+3) En cada afirmación clave, agrega referencia [ruta/archivo] o [comando].
+4) Si algo no se puede comprobar, marca "No confirmado" + qué falta validar.
+5) No inventes rutas, componentes, comandos ni comportamiento.
+
+Salida obligatoria en cada respuesta:
+Incluye al final un bloque corto llamado "Insumos para nota" con 4 líneas:
+- Arquitectura:
+- Flujo de datos:
+- Comandos clave:
+- Dudas técnicas:
+
+Reglas del bloque:
+- Máximo 1 bullet por línea.
+- Solo hechos confirmados; si no hay, usa "No confirmado".
+- Reutilizable tal cual para un archivo Markdown final.
+
+Cuando yo escriba: "Consolidar nota":
+1) Genera una nota final en Markdown con secciones exactas:
+   - Arquitectura
+   - Flujo de datos
+   - Comandos clave
+   - Dudas técnicas
+   - Validaciones pendientes (0–3 ítems)
+2) Crea (o actualiza) el archivo `onboarding-notas.md` en la raíz de `eCommApp`.
+3) Guarda el archivo.
+4) Muéstrame el contenido final y confirma la ruta exacta guardada.
+Si no puedes escribir archivos en este modo, indícalo explícitamente y entrega el contenido listo para pegar.
+```
+
+## Paso 3: Entender propósito funcional de la app (modo Ask)
 
 Ejecuta prompts como:
 
@@ -49,7 +85,7 @@ Resultado esperado:
 - descripción clara del dominio e-commerce,
 - mención de catálogo, carrito y checkout.
 
-## Paso 3: Mapear estructura del código
+## Paso 4: Mapear estructura del código (modo Ask)
 
 Prompts sugeridos:
 
@@ -69,7 +105,7 @@ Checklist esperado:
 4. `src/components/ProductList.tsx`
 5. `src/data/products.ts`
 
-## Paso 4: Identificar stack y comandos operativos
+## Paso 5: Identificar stack y comandos operativos (modo Ask)
 
 Prompts sugeridos:
 
@@ -92,18 +128,21 @@ npm run test:coverage
 npm run build
 ```
 
-## Paso 5: Registrar hallazgos de onboarding
+## Paso 6: Consolidar y guardar hallazgos de onboarding
 
-Guardar en una nota corta:
+1. Cambia a modo **Agent** para permitir escritura de archivo.
+2. Ejecuta este prompt:
 
-1. arquitectura,
-2. flujo de datos,
-3. comandos clave,
-4. dudas técnicas.
+```text
+Consolidar nota
+```
 
-> Screenshot sugerido:
->
-> ![Screenshot - ../assets/screenshots/e2-step5-onboarding-notes.png](../assets/screenshots/e2-step5-onboarding-notes.png)
+3. Verifica que `onboarding-notas.md` incluya:
+
+   1. arquitectura,
+   2. flujo de datos,
+   3. comandos clave,
+   4. dudas técnicas.
 
 ## Criterio de completitud
 
@@ -112,6 +151,5 @@ Completado cuando el participante produce:
 1. resumen funcional,
 2. mapa de archivos críticos,
 3. lista de comandos de operación diaria.
-
 
 
