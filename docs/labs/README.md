@@ -24,4 +24,5 @@ Este directorio contiene la guía detallada de los 7 ejercicios adaptados:
 
 Registra evidencia con salidas de comandos, cambios en archivos y resultados funcionales según el criterio de completitud de cada ejercicio.
 
+Convención operativa recomendada: ejecutar todos los ejercicios en rama `workshop/<github-user>-<empresa>` y abrir PR a `main`.
 

@@ -19,8 +19,16 @@ Proyecto base para construir un workshop de GitHub Copilot, optimizado para Visu
 
 ```powershell
 cd C:\dev
-git clone https://github.com/tinocoh/gh-copilot-workshop-vs.git
-cd gh-copilot-workshop-vs\eCommApp
+$ORG="<ORG_CLIENTE>"
+$USER="<github-user>"
+git clone https://github.com/$ORG/gh-copilot-workshop-vs.git
+cd gh-copilot-workshop-vs
+gh repo fork $ORG/gh-copilot-workshop-vs --clone=false
+git remote rename origin upstream
+git remote add origin https://github.com/$USER/gh-copilot-workshop-vs.git
+git remote set-url --push upstream no_push
+git checkout -b workshop/<github-user>-<empresa>
+cd eCommApp
 npm install
 npm run dev
 ```

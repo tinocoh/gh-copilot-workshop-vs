@@ -7,6 +7,7 @@ Bienvenido al portal del taller. Este sitio ofrece una experiencia de navegació
 1. Revisa prerrequisitos: **Participantes -> Prerrequisitos y clonado**
 2. Ejecuta baseline inicial: **Guías -> Ejercicio 1**
 3. Continúa de forma secuencial hasta **Ejercicio 7**
+4. Trabaja siempre en tu rama de taller (`workshop/<github-user>-<empresa>`), no en `main`.
 
 ## Objetivos del programa
 
