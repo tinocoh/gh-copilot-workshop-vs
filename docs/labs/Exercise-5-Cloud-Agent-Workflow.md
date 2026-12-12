@@ -22,6 +22,7 @@ Antes de ejecutar el ejercicio, valida en GitHub:
 2. **Copilot cloud agent** disponible en el repositorio.
 3. En el issue, **Copilot** aparece en la lista de **Assignees**.
 4. GitHub Actions habilitado para que el PR ejecute checks.
+5. Flujo de trabajo en fork activo: `upstream` (repo central) y `origin` (fork participante).
 
 Si no puedes asignar el issue al bot (por ejemplo, error de permisos), aplica fallback:
 
@@ -71,10 +72,15 @@ Resume los cambios del PR, riesgos y pruebas ejecutadas.
 
 1. Marcar ready for review (si aplica).
 2. Merge PR.
-3. Desde `eCommApp`, sincronizar local:
+3. Sincronizar fork y rama local desde `upstream`:
 
 ```powershell
-git pull
+git fetch upstream
+git checkout main
+git merge upstream/main
+git push origin main
+git checkout workshop/<github-user>-<empresa>
+git rebase main
 npm run test:run
 ```
 
@@ -90,5 +96,4 @@ Completado cuando:
 1. issue pasa a PR y merge,
 2. cambios sincronizados localmente,
 3. funcionalidad validada sin regresiones evidentes.
-
 
