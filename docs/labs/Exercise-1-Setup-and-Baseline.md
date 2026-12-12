@@ -72,6 +72,7 @@ Si `npm install` está restringido:
 Desde `eCommApp`:
 
 ```powershell
+Set-Location C:\dev\gh-copilot-workshop-vs\eCommApp
 npm install
 npm run dev
 ```
@@ -92,6 +93,7 @@ Antes del paso 5:
 Desde `eCommApp`:
 
 ```powershell
+Set-Location C:\dev\gh-copilot-workshop-vs\eCommApp
 npm run test:run
 npm run build
 ```
